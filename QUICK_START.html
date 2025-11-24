@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Start - SULTHAN FF</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        h2 {
+            color: #4a5568;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .step {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+        .step h3 {
+            color: #2d3748;
+            margin-bottom: 10px;
+        }
+        code {
+            background: #2d3748;
+            color: #10b981;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            display: inline-block;
+            margin: 5px 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .info-box {
+            background: #e6fffa;
+            border: 2px solid #10b981;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Quick Start Guide</h1>
+        <p style="color: #666; margin-bottom: 30px;">Get your SULTHAN FF Billing App running on mobile in minutes!</p>
+
+        <div class="step">
+            <h3>Method 1: Double-Click Script (Easiest)</h3>
+            <p><strong>Windows:</strong> Double-click <code>start-server.bat</code></p>
+            <p><strong>Mac/Linux:</strong> Double-click <code>start-server.sh</code> (or run in terminal)</p>
+            <p>Then open the URL shown on your mobile browser!</p>
+        </div>
+
+        <div class="step">
+            <h3>Method 2: Manual Server Start</h3>
+            <p><strong>Open Terminal/Command Prompt</strong> in this folder and run:</p>
+            <code>python -m http.server 8000</code>
+            <p style="margin-top: 10px;">Or for Python 3:</p>
+            <code>python3 -m http.server 8000</code>
+        </div>
+
+        <div class="step">
+            <h3>Method 3: Find Your IP Address</h3>
+            <p><strong>Windows:</strong> Open Command Prompt, type <code>ipconfig</code></p>
+            <p>Look for "IPv4 Address" (e.g., 192.168.1.100)</p>
+            <p><strong>Mac/Linux:</strong> Open Terminal, type <code>ifconfig</code></p>
+            <p>Look for "inet" address (not 127.0.0.1)</p>
+        </div>
+
+        <div class="step">
+            <h3>Method 4: Access on Mobile</h3>
+            <ol>
+                <li>Make sure your phone is on the <strong>same Wi-Fi</strong> as your computer</li>
+                <li>Open browser on your phone (Chrome, Safari, etc.)</li>
+                <li>Type: <code>http://[YOUR-IP]:8000</code></li>
+                <li>Example: <code>http://192.168.1.100:8000</code></li>
+            </ol>
+        </div>
+
+        <div class="info-box">
+            <strong>💡 Tip:</strong> If you can't access from mobile, check:
+            <ul>
+                <li>Both devices are on the same Wi-Fi network</li>
+                <li>Windows Firewall allows Python through</li>
+                <li>Try disabling firewall temporarily to test</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="btn">Open Billing App →</a>
+
+        <h2>Need More Help?</h2>
+        <p>Check <code>MOBILE_ACCESS_GUIDE.md</code> for detailed instructions and alternative methods.</p>
+    </div>
+</body>
+</html>
+
